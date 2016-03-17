@@ -12,7 +12,7 @@ Pour utiliser l'extension, glissez le bloc "Contrôle moteur" dans votre cinéma
  - <strong>vitesse</strong> : vitesse de rotation du moteur, de 0 à 255.
 </ul>
 <br />
-#### Pack Suitcase #### 
+## Header 2
 <br />
 ![alt tag](https://github.com/paulcoiffier/mblock_motor_extension/blob/master/screenshot.png)
 # Exemple 
