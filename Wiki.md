@@ -3,6 +3,7 @@ Extension pour le contrôle de moteurs avec la shield DK Electronics Arduino pou
 <br />
 # Installation
 Pour l'installer, importer l'extension dans son format zip (dans le dossier <strong>"dist"</strong> -> <strong>"Controlleur moteur.zip"</strong>) depuis le gestionnaire d'extensions MBlock.
+Vous pouvez également télécharger l'extension en cliquant <a href="https://github.com/paulcoiffier/mblock_motor_extension/raw/master/dist/Controleur%20moteur.zip">ICI</a>
 <br />
 # Utilisation
 Pour utiliser l'extension, glissez le bloc "Contrôle moteur" dans votre cinématique et renseignez-y les paramètres : 
