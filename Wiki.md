@@ -10,7 +10,7 @@ Pour utiliser l'extension, glissez le bloc "Contrôle moteur" dans votre cinéma
  - <strong>état</strong> : 0 = arrêté, 1 = démarré
  - <strong>sens</strong> : 0 (avant) ou 1 (arrière)
  - <strong>vitesse</strong> : vitesse de rotation du moteur, de 0 à 255.
-</ul>
+..te
 <br />
 ## Header 2
 <br />
