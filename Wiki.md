@@ -12,7 +12,6 @@ Pour utiliser l'extension, glissez le bloc "Contrôle moteur" dans votre cinéma
     + <strong>vitesse</strong> : vitesse de rotation du moteur, de 0 à 255.
 <br />
 <br />
-⋅⋅⋅To have a line break without a paragraph, you will need to use two trailing spaces.⋅⋅
 # Exemple 
 <br />
 ![alt tag](https://github.com/paulcoiffier/mblock_motor_extension/blob/master/screenshot.png)
