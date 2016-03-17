@@ -12,7 +12,9 @@ Pour utiliser l'extension, glissez le bloc "Contrôle moteur" dans votre cinéma
 - <strong>vitesse</strong> : vitesse de rotation du moteur, de 0 à 255.
 ..te
 <br />
-## Header 2
+>>> def factorial(n):
+...     return 1 if n < 2 else n * factorial(n - 1)
+... 
 <br />
 ![alt tag](https://github.com/paulcoiffier/mblock_motor_extension/blob/master/screenshot.png)
 # Exemple 
